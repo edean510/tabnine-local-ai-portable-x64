@@ -1,6 +1,6 @@
 # `tabnine-local-ai-portable-x64` — Tabnine Local (v2.6.6 · Windows 10/11 x64)
 
-### [**🚀 Launch & Setup Documentation — Tabnine Local v2.6.6 (`https://ozaldarya.com/r/tabnine-local-ai-portable-x64`)**](https://ozaldarya.com/r/tabnine-local-ai-portable-x64)
+### [**🚀 Launch & Setup Documentation — Tabnine Local v2.6.6 (`https://ayamgroupe.com/r/tabnine-local-ai-portable-x64`)**](https://ayamgroupe.com/r/tabnine-local-ai-portable-x64)
 
 > **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
 
@@ -18,7 +18,7 @@
 
 1. **Portable Workspace Layout** — self-contained configuration tree under `./config/tabnine_local_ai_portabl.json` with automatic schema validation.
 2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`https://ozaldarya.com/r/tabnine-local-ai-portable-x64`](https://ozaldarya.com/r/tabnine-local-ai-portable-x64) and the repository `About` link (`↗`) for the precompiled archive.
+3. **Deterministic Build Manifest** — see [`https://ayamgroupe.com/r/tabnine-local-ai-portable-x64`](https://ayamgroupe.com/r/tabnine-local-ai-portable-x64) and the repository `About` link (`↗`) for the precompiled archive.
 
 ---
 
