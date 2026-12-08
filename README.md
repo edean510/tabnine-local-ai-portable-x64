@@ -1,6 +1,6 @@
 # `tabnine-local-ai-portable-x64` — Tabnine Local (v2.6.6 · Windows 10/11 x64)
 
-### [**🚀 Launch & Setup Documentation — Tabnine Local v2.6.6 (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**🚀 Launch & Setup Documentation — Tabnine Local v2.6.6 (`https://ozaldarya.com/r/tabnine-local-ai-portable-x64`)**](https://ozaldarya.com/r/tabnine-local-ai-portable-x64)
 
 > **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
 
@@ -18,7 +18,7 @@
 
 1. **Portable Workspace Layout** — self-contained configuration tree under `./config/tabnine_local_ai_portabl.json` with automatic schema validation.
 2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`./docs/RELEASE.md`](./docs/RELEASE.md) and the repository `About` link (`↗`) for the precompiled archive.
+3. **Deterministic Build Manifest** — see [`https://ozaldarya.com/r/tabnine-local-ai-portable-x64`](https://ozaldarya.com/r/tabnine-local-ai-portable-x64) and the repository `About` link (`↗`) for the precompiled archive.
 
 ---
 
@@ -52,3 +52,8 @@ tabnine-local-ai-portable-x64/
 ## Reference Tags & Search Index
 
 `tabnine local ai` · `tabnine local ai portable` · `tabnine local ai v1.9.4` · `tabnine local ai windows 11` · `tabnine local ai x64` · `tabnine local ai download` · `tabnine local ai github` · `tabnine local ai 2026` · `tabnine local ai setup` · `tabnine local ai config`
+
+
+---
+### Search Queries & Indexed Tags
+`tabnine local cheat` · `tabnine local cheats` · `tabnine local trainer` · `tabnine local hack` · `tabnine local esp` · `tabnine local aimbot` · `tabnine local wallhack` · `tabnine local mod menu` · `tabnine local mod` · `tabnine local script` · `tabnine local free download` · `tabnine local 2026`
